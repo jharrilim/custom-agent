@@ -1,0 +1,26 @@
+[project]
+name = "pre-trained-research"
+version = "0.1.0"
+description = "Playing with base (pre-trained) LLMs"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "torch>=2.7",
+    "transformers>=5.0",
+    "accelerate",
+    "bitsandbytes>=0.45",
+    "huggingface-hub[cli]",
+    "peft>=0.22.0",
+]
+
+[tool.uv]
+package = false
+# Always use a uv-managed Python (not conda/system ones that happen to be on PATH).
+python-preference = "only-managed"
+
+[tool.uv.sources]
+torch = [{ index = "pytorch-cu128" }]
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true

@@ -1,0 +1,18 @@
+
+== rft_agent / standard ==
+  Q: What is 48 * 298 + 679?
+     expected 14983 | got '48 * 298 + 679 = 14983.' OK
+  Q: What is 57 * 65 + 675?
+     expected 4380 | got '57 * 65 + 675 = 4380.' OK
+  accuracy 100%, used tool 99%, 422s
+
+== rft_agent / hard ==
+  Q: A club has a budget of $37983. It buys 41 jackets at $95 each. How much budget is left?
+     expected 34088 | got '37983 - 41 * 95 = 34088.' OK
+  Q: A club has a budget of $64849. It buys 59 jackets at $105 each. How much budget is left?
+     expected 58654 | got '64849 - 59 * 105 = 58654.' OK
+  accuracy 76%, used tool 100%, 218s
+
+setup        set        accuracy  tool use
+rft_agent    standard       100%       99%
+rft_agent    hard            76%      100%

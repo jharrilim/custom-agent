@@ -1,0 +1,22 @@
+Loading weights:   0%|          | 0/320 [00:00<?, ?it/s]Loading weights:   0%|          | 1/320 [00:00<00:42,  7.54it/s]Loading weights:  19%|█▉        | 61/320 [00:00<00:00, 300.72it/s]Loading weights:  31%|███       | 98/320 [00:00<00:00, 321.57it/s]Loading weights:  44%|████▍     | 142/320 [00:00<00:00, 351.12it/s]Loading weights:  57%|█████▋    | 181/320 [00:00<00:00, 347.04it/s]Loading weights:  69%|██████▉   | 220/320 [00:00<00:00, 352.24it/s]Loading weights:  81%|████████  | 258/320 [00:00<00:00, 357.78it/s]Loading weights:  92%|█████████▏| 295/320 [00:00<00:00, 360.99it/s]Loading weights: 100%|██████████| 320/320 [00:00<00:00, 340.76it/s]
+W1202 15:33:50.655000 26736 Lib\site-packages\torch\utils\flop_counter.py:29] triton not found; flop counting will not work for triton kernels
+20/100 problems, solved 10, kept 20 trajectories
+40/100 problems, solved 25, kept 47 trajectories
+60/100 problems, solved 36, kept 69 trajectories
+80/100 problems, solved 47, kept 90 trajectories
+100/100 problems, solved 60, kept 114 trajectories
+solved 60/100 at least once; wrote 114 trajectories to E:\source\pre-trained-research\tool_agent\data\rft.jsonl
+Loading weights:   0%|          | 0/320 [00:00<?, ?it/s]Loading weights:   0%|          | 1/320 [00:00<00:36,  8.70it/s]Loading weights:  19%|█▉        | 61/320 [00:00<00:00, 321.29it/s]Loading weights:  31%|███       | 98/320 [00:00<00:00, 338.65it/s]Loading weights:  44%|████▍     | 142/320 [00:00<00:00, 354.85it/s]Loading weights:  57%|█████▋    | 181/320 [00:00<00:00, 355.58it/s]Loading weights:  69%|██████▉   | 220/320 [00:00<00:00, 364.25it/s]Loading weights:  80%|████████  | 257/320 [00:00<00:00, 353.78it/s]Loading weights:  92%|█████████▏| 293/320 [00:00<00:00, 355.49it/s]Loading weights: 100%|██████████| 320/320 [00:00<00:00, 347.07it/s]
+W1202 16:02:24.677000 22224 Lib\site-packages\torch\utils\flop_counter.py:29] triton not found; flop counting will not work for triton kernels
+trainable params: 10,822,656 || all params: 763,215,680 || trainable%: 1.4180
+114 examples, 58 steps
+E:\source\pre-trained-research\tool_agent\sft.py:104: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+step 10/58  loss 0.0374  17s
+step 20/58  loss 0.0354  33s
+step 30/58  loss 0.0318  48s
+step 40/58  loss 0.0290  63s
+step 50/58  loss 0.0260  78s
+step 58/58  loss 0.0250  90s
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+saved adapter to E:\source\pre-trained-research\tool_agent\out\rft

@@ -1,0 +1,22 @@
+
+== base_plain ==
+  Q: What is 48 * 298 + 679?
+  expected 14983 | got: '14,179' X
+  Q: What is 57 * 65 + 675?
+  expected 4380 | got: '5700' X
+  Q: A shop sells 88 tickets at $55 each and also gets $643 in donations. How much money does it take in?
+  expected 5483 | got: '$119' X
+  accuracy 35%
+
+== base_agent ==
+  Q: What is 48 * 298 + 679?
+  expected 14983 | got: '14983' OK
+  Q: What is 57 * 65 + 675?
+  expected 4380 | got: '4380' OK
+  Q: A shop sells 88 tickets at $55 each and also gets $643 in donations. How much money does it take in?
+  expected 5483 | got: 'To calculate the total money taken in, we need to add the revenue from tickets and donations.\n\nReven' OK
+  accuracy 93%
+
+setup         accuracy  tool use    time   (n=100)
+base_plain         35%        0%    148s
+base_agent         93%       58%    408s

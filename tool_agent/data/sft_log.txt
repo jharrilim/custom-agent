@@ -1,0 +1,21 @@
+Loading weights:   0%|          | 0/320 [00:00<?, ?it/s]Loading weights:   5%|▍         | 15/320 [00:00<00:02, 149.03it/s]Loading weights:  17%|█▋        | 53/320 [00:00<00:00, 270.87it/s]Loading weights:  29%|██▉       | 93/320 [00:00<00:00, 316.24it/s]Loading weights:  42%|████▏     | 134/320 [00:00<00:00, 340.12it/s]Loading weights:  53%|█████▎    | 171/320 [00:00<00:00, 342.55it/s]Loading weights:  66%|██████▋   | 212/320 [00:00<00:00, 350.79it/s]Loading weights:  79%|███████▉  | 252/320 [00:00<00:00, 358.89it/s]Loading weights:  91%|█████████▏| 292/320 [00:00<00:00, 366.36it/s]Loading weights: 100%|██████████| 320/320 [00:00<00:00, 349.57it/s]
+W1202 14:44:19.445000 2240 Lib\site-packages\torch\utils\flop_counter.py:29] triton not found; flop counting will not work for triton kernels
+E:\source\pre-trained-research\tool_agent\sft.py:104: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+trainable params: 10,822,656 || all params: 763,215,680 || trainable%: 1.4180
+1000 examples, 125 steps
+step 10/125  loss 0.1843  105s
+step 20/125  loss 0.0868  198s
+step 30/125  loss 0.0485  302s
+step 40/125  loss 0.0365  402s
+step 50/125  loss 0.0291  502s
+step 60/125  loss 0.0287  600s
+step 70/125  loss 0.0263  705s
+step 80/125  loss 0.0255  805s
+step 90/125  loss 0.0253  903s
+step 100/125  loss 0.0263  1008s
+step 110/125  loss 0.0275  1108s
+step 120/125  loss 0.0257  1215s
+step 125/125  loss 0.0246  1270s
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+saved adapter to E:\source\pre-trained-research\tool_agent\out\sft

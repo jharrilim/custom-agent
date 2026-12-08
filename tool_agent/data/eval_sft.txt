@@ -1,0 +1,50 @@
+
+== base_plain / standard ==
+  Q: What is 48 * 298 + 679?
+     expected 14983 | got '14,179' X
+  Q: What is 57 * 65 + 675?
+     expected 4380 | got '5700' X
+  accuracy 35%, used tool 0%, 135s
+
+== base_plain / hard ==
+  Q: A club has a budget of $37983. It buys 41 jackets at $95 each. How much budget is left?
+     expected 34088 | got '$1000' X
+  Q: A club has a budget of $64849. It buys 59 jackets at $105 each. How much budget is left?
+     expected 58654 | got '$105 * 59 = $6195. So' X
+  accuracy 0%, used tool 0%, 67s
+
+== base_agent / standard ==
+  Q: What is 48 * 298 + 679?
+     expected 14983 | got '14983' OK
+  Q: What is 57 * 65 + 675?
+     expected 4380 | got '4380' OK
+  accuracy 93%, used tool 58%, 384s
+
+== base_agent / hard ==
+  Q: A club has a budget of $37983. It buys 41 jackets at $95 each. How much budget is left?
+     expected 34088 | got 'I\'ll evaluate this arithmetic expression for you.\n\n<tool_call>\n{"name": "calculator", "arg' X
+  Q: A club has a budget of $64849. It buys 59 jackets at $105 each. How much budget is left?
+     expected 58654 | got 'The club has $58,654 left after buying the jackets.' OK
+  accuracy 54%, used tool 36%, 430s
+
+== sft_agent / standard ==
+  Q: What is 48 * 298 + 679?
+     expected 14983 | got '48 * 298 + 679 = 14983.' OK
+  Q: What is 57 * 65 + 675?
+     expected 4380 | got '57 * 65 + 675 = 4380.' OK
+  accuracy 100%, used tool 100%, 415s
+
+== sft_agent / hard ==
+  Q: A club has a budget of $37983. It buys 41 jackets at $95 each. How much budget is left?
+     expected 34088 | got '37983 - 41 * 95 = 34088.' OK
+  Q: A club has a budget of $64849. It buys 59 jackets at $105 each. How much budget is left?
+     expected 58654 | got '64849 - 59 * 105 = 58654.' OK
+  accuracy 70%, used tool 100%, 215s
+
+setup        set        accuracy  tool use
+base_plain   standard        35%        0%
+base_plain   hard             0%        0%
+base_agent   standard        93%       58%
+base_agent   hard            54%       36%
+sft_agent    standard       100%      100%
+sft_agent    hard            70%      100%
